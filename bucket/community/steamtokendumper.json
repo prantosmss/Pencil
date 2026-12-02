@@ -1,20 +1,20 @@
 {
-    "version": "2026.08.20",
+    "version": "2026.12.02",
     "description": "🔢 Submit users' PICS access tokens to SteamDB",
     "homepage": "https://steamdb.info/tokendumper/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/SteamDatabase/SteamTokenDumper/releases/download/2026.08.20/SteamTokenDumper-win-x64.zip",
-            "hash": "75d448f689e023c7557d7fa97ea4268ff442357bb6285c8734bafbced25d5e60"
+            "url": "https://github.com/SteamDatabase/SteamTokenDumper/releases/download/2026.12.02/SteamTokenDumper-win-x64.zip",
+            "hash": "a2a23dbc331b070ce8cdb92eecc174b629ba4a2c6f716b9875a577eda4dff4a3"
         },
         "32bit": {
-            "url": "https://github.com/SteamDatabase/SteamTokenDumper/releases/download/2026.08.20/SteamTokenDumper-win-x86.zip",
-            "hash": "4227a36ec120f0a668bcf410167ff39ed1f9845a2b0826759ba0a30706c35f05"
+            "url": "https://github.com/SteamDatabase/SteamTokenDumper/releases/download/2026.12.02/SteamTokenDumper-win-x86.zip",
+            "hash": "1f185e96230728167005b34a2dd27d5746389bfbec6e3dac9baaf17e841e0213"
         },
         "arm64": {
-            "url": "https://github.com/SteamDatabase/SteamTokenDumper/releases/download/2026.08.20/SteamTokenDumper-win-arm64.zip",
-            "hash": "7555153a898e343f047063659ceebb75aab446cd5a76cfb97032ce2494ff754e"
+            "url": "https://github.com/SteamDatabase/SteamTokenDumper/releases/download/2026.12.02/SteamTokenDumper-win-arm64.zip",
+            "hash": "a1e78b299b27d761e8555defb92e9376d9ec579f4b8be3e5b837b8a76a6170c2"
         }
     },
     "pre_install": [
